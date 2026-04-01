@@ -1,8 +1,6 @@
-# LaunchDeck
-A Game Launcher for Windows in Python developed by AI (ChatGPT and Gemini respectively)
 # 🎮 LaunchDeck
 
-A modern, lightweight local game launcher for Windows.
+A modern, lightweight local game launcher for Windows developed by Gemini and ChatGPT.
 
 LaunchDeck automatically scans your game folders, downloads cover art, tracks playtime, and lets you launch games from a clean UI — no heavy clients required.
 
